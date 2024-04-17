@@ -10,13 +10,9 @@ Doe een performance test en onderzoek hoe websites werken als iemand met een hel
 
 Analyseer de verschillende metrics voor een Performance test met [Lighthouse](https://developer.chrome.com/docs/lighthouse) of [PageSpeed Insights](https://pagespeed.web.dev/). Lees per metric wat het is, wat het meet en hoe je het zou kunnen verbeteren. Bekijk welke Opportunities en Diagnostics zijn gevonden
 
-2. Kleur & kleurenblindheid:
+2. Javascript (volledig):
 
-Onderzoek of een website het nog goed doet als er geen kleur kan worden getoond, of als een gebruiker kleurenblind is.
-
-3. Muis/Trackpad:
-
-Onderzoek of je een site nog wel goed kan bedienen als je geen muis of trackpad kan gebruiken.
+Onderzoek wat er gebeurt als JavaScript uit staat, het niet goed doet of wordt geblokkeerd in verband met veiligheids-instellingen. Doet alles het nog? Werk het menu goed? Kun je formulieren nog wel gebuiken?
 
 ***
 
@@ -90,6 +86,27 @@ Diagnostics:
 ![Screenshot 2024-04-17 110620](https://github.com/Abeeryu/break-the-web/assets/144008500/2d38e1b7-6aa6-4424-a89d-c61c7b03bc8b)
 ![Screenshot 2024-04-17 110635](https://github.com/Abeeryu/break-the-web/assets/144008500/f725c8ba-d18a-4f2d-ae57-140573b380c9)
 
-## **2. Kleur & kleurenblindheid:**
+## **2. Java Script (volledig):**
 
-## **3. Muis/Trackpad**
+### Met en zonder JS:
+
+1. De slider werkt wel met Js, maar zonder Js kunnen de foto's niet laden en de slider werkt niet.
+
+![Screenshot 2024-04-17 113500](https://github.com/Abeeryu/break-the-web/assets/144008500/71832532-a35b-47a0-adeb-95d570f74b33)
+![Screenshot 2024-04-17 113431](https://github.com/Abeeryu/break-the-web/assets/144008500/ceeedfb6-9906-4d66-bbf0-1587c27a24fc)
+
+2. De video werkt wel met Js, maar zonder Js werkt niet.
+
+![Screenshot 2024-04-17 112602](https://github.com/Abeeryu/break-the-web/assets/144008500/250037e7-b780-422e-8269-2765916a1ae7)
+![Screenshot 2024-04-17 112527](https://github.com/Abeeryu/break-the-web/assets/144008500/861f4989-f531-4ab6-a276-56bc25124be5)
+
+3. De footer verschijnt wel met Js, maar hij verschijnt niet zonder Js.
+
+![Screenshot 2024-04-17 112548](https://github.com/Abeeryu/break-the-web/assets/144008500/c2f3a262-ca2f-4993-a187-f74504ff0ba7)
+![Screenshot 2024-04-17 112752](https://github.com/Abeeryu/break-the-web/assets/144008500/78b60f31-0b65-48da-bc72-215d0c12b1aa)
+
+
+
+
+
+
