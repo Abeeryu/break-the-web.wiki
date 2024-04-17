@@ -2,7 +2,7 @@
 
 Het Web laten 'breken' door features van het platform bewust uit te zetten. Internet snelheid, afbeeldingen, custom fonts, kleur, muis en JavaScript.
 
-Ik ga de website van mijn vorige stage plek **BARTS** testen op de volgende punten:
+Ik ga de website van mijn vorige stage plek **BARTS** testen op de volgende features :
 
 1. Performance test & Internet snelheid:
 
