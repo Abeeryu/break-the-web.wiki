@@ -4,13 +4,13 @@ Het Web laten 'breken' door features van het platform bewust uit te zetten. Inte
 
 Ik ga de website van mijn vorige stage plek **BARTS** testen op de volgende features :
 
-1. Performance test & Internet snelheid:
+**1. Performance test & Internet snelheid:**
 
 Doe een performance test en onderzoek hoe websites werken als iemand met een hele lage internet snelheid een website bezoekt.
 
 Analyseer de verschillende metrics voor een Performance test met [Lighthouse](https://developer.chrome.com/docs/lighthouse) of [PageSpeed Insights](https://pagespeed.web.dev/). Lees per metric wat het is, wat het meet en hoe je het zou kunnen verbeteren. Bekijk welke Opportunities en Diagnostics zijn gevonden
 
-2. Javascript (volledig):
+**2. Javascript (volledig):**
 
 Onderzoek wat er gebeurt als JavaScript uit staat, het niet goed doet of wordt geblokkeerd in verband met veiligheids-instellingen. Doet alles het nog? Werk het menu goed? Kun je formulieren nog wel gebuiken?
 
