@@ -18,6 +18,8 @@ Onderzoek wat er gebeurt als JavaScript uit staat, het niet goed doet of wordt g
 
 ## **1. Performance test & Internet snelheid:**
 
+Ik heb hier een lighthouse test gedaan voor performance desktop en mobile versie.
+
 ### Desktop:
 
 ![Screenshot 2024-04-17 110924](https://github.com/Abeeryu/break-the-web/assets/144008500/77eea5ae-4a31-4051-b0a2-5d62b82b0308)
@@ -87,6 +89,8 @@ Diagnostics:
 ![Screenshot 2024-04-17 110635](https://github.com/Abeeryu/break-the-web/assets/144008500/f725c8ba-d18a-4f2d-ae57-140573b380c9)
 
 ## **2. Java Script (volledig):**
+
+Ik heb naar Instellingen > Privacy en beveiliging > Site-instellingen > JavaScript gegaan. Hier kan je de Js in en uit schakelen.
 
 ### Met en zonder JS:
 
