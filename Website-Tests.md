@@ -24,31 +24,31 @@ Onderzoek of je een site nog wel goed kan bedienen als je geen muis of trackpad 
 
 ### Desktop:
 
-![Screenshot 2024-04-17 003401](https://github.com/Abeeryu/break-the-web/assets/144008500/fc3e8e1a-5239-41c2-a538-ada8fc2db251)
+![Screenshot 2024-04-17 110924](https://github.com/Abeeryu/break-the-web/assets/144008500/77eea5ae-4a31-4051-b0a2-5d62b82b0308)
 
 ### First Contentful Paint (FCP):
 
 is one of six metrics tracked in the Performance section of the Lighthouse report. It marks the time at which the first text or image is painted.
 
-The Lighthouse displays FCP in seconds: 0.6 s
+The Lighthouse displays FCP in seconds: 0.8 s
 
 ### Total Blocking Time:
 
 Sum of all time periods between FCP and Time to Interactive, when task length exceeded 50ms, expressed in milliseconds.
 
-The Lighthouse report displays TBT in milliseconds: 450 ms
+The Lighthouse report displays TBT in milliseconds: 200 ms
 
 ### Speed Index:
 
 Speed Index shows how quickly the contents of a page are visibly populated.
 
-Lighthouse displays Speed Index in seconds: 2.2 s
+Lighthouse displays Speed Index in seconds: 2.3 s
 
 ### Largest Contentful Paint:
 
 It marks the time at which the largest text or image is painted.
 
-Lighthouse displays LCP in seconds: 2.8 s
+Lighthouse displays LCP in seconds: 2.4 s
 
 ### Cumulative Layout Shift:
 
@@ -56,37 +56,39 @@ It measures the movement of visible elements within the viewport.
 
 Lighthouse display is: 2.01
 
-![Screenshot 2024-04-17 003510](https://github.com/Abeeryu/break-the-web/assets/144008500/1237ceca-529b-40d2-aace-2b2c7725898b)
-![Screenshot 2024-04-17 003528](https://github.com/Abeeryu/break-the-web/assets/144008500/7133ffcf-8757-45fc-81b2-0d3e2d88430d)
+Diagnostics:
+
+![Screenshot 2024-04-17 110937](https://github.com/Abeeryu/break-the-web/assets/144008500/954346d6-5b33-4bf7-8164-59a14eca95f6)
+![Screenshot 2024-04-17 110950](https://github.com/Abeeryu/break-the-web/assets/144008500/d67999f8-5f9e-417a-8b4d-db7db036b6dc)
 
 ### Mobile:
 
-![Screenshot 2024-04-17 003841](https://github.com/Abeeryu/break-the-web/assets/144008500/fd2934ac-a218-4767-a6d1-1a1b74e14b92)
+![Screenshot 2024-04-17 105840](https://github.com/Abeeryu/break-the-web/assets/144008500/ca90dd1b-7e6a-4eb4-8496-177ad7f61c46)
 
 ### First Contentful Paint (FCP):
 
-The Lighthouse displays FCP in seconds: 4.0 s
+The Lighthouse displays FCP in seconds: 2.6 s
 
 ### Total Blocking Time:
 
-The Lighthouse report displays TBT in milliseconds: 3,670 ms
+The Lighthouse report displays TBT in milliseconds: 2,620 ms
 
 ### Speed Index:
 
-Lighthouse displays Speed Index in seconds: 9.4 s
+Lighthouse displays Speed Index in seconds: 32.5 s
 
 ### Largest Contentful Paint:
 
-Lighthouse displays LCP in seconds: 10.5 s
+Lighthouse displays LCP in seconds: 10.3 s
 
 ### Cumulative Layout Shift:
 
-Lighthouse display is: 1.053
+Lighthouse display is: 1.401
 
 Diagnostics:
 
-![Screenshot 2024-04-17 003913](https://github.com/Abeeryu/break-the-web/assets/144008500/ffe8de84-122c-4c91-85ca-eb3eca7b7ba8)
-![Screenshot 2024-04-17 003934](https://github.com/Abeeryu/break-the-web/assets/144008500/ca3678ee-f135-433f-b6a7-e09bb43966ef)
+![Screenshot 2024-04-17 110620](https://github.com/Abeeryu/break-the-web/assets/144008500/2d38e1b7-6aa6-4424-a89d-c61c7b03bc8b)
+![Screenshot 2024-04-17 110635](https://github.com/Abeeryu/break-the-web/assets/144008500/f725c8ba-d18a-4f2d-ae57-140573b380c9)
 
 ## **2. Kleur & kleurenblindheid:**
 
