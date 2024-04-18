@@ -14,6 +14,10 @@ Analyseer de verschillende metrics voor een Performance test met [Lighthouse](ht
 
 Onderzoek wat er gebeurt als JavaScript uit staat, het niet goed doet of wordt geblokkeerd in verband met veiligheids-instellingen. Doet alles het nog? Werk het menu goed? Kun je formulieren nog wel gebuiken?
 
+**3. Muis/Trackpad**
+
+Onderzoek of je een site nog wel goed kan bedienen als je geen muis of trackpad kan gebruiken.
+
 ***
 
 ## **1. Performance test & Internet snelheid:**
@@ -110,7 +114,15 @@ Ik heb naar Instellingen > Privacy en beveiliging > Site-instellingen > JavaScri
 ![Screenshot 2024-04-17 112752](https://github.com/Abeeryu/break-the-web/assets/144008500/78b60f31-0b65-48da-bc72-215d0c12b1aa)
 
 
+## **3. Muis/Trackpad:**
 
+Ik heb een tab website gedaan. Ik kan overal met de tab komen. Maar het is niet altijd duidelijk waar de muis ligt.
 
+Hier is wel duidelijk waar staat he.
 
+![Screenshot 2024-04-19 004836](https://github.com/Abeeryu/break-the-web/assets/144008500/ad825497-dd60-42b6-b16b-dce6f3505cfc)
 
+In de groot images en video's was het niet echt duidelijk. Ik besteed wat tijd om het te vinden.
+
+![Screenshot 2024-04-19 004911](https://github.com/Abeeryu/break-the-web/assets/144008500/e7de494a-7966-4003-9f04-6a081dc00e93)
+![Screenshot 2024-04-19 004955](https://github.com/Abeeryu/break-the-web/assets/144008500/bdbf4c76-787f-4c89-8f4a-53c9cdae906c)
