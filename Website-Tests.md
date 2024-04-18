@@ -122,7 +122,7 @@ Hier is wel duidelijk waar staat he.
 
 ![Screenshot 2024-04-19 004836](https://github.com/Abeeryu/break-the-web/assets/144008500/ad825497-dd60-42b6-b16b-dce6f3505cfc)
 
-In de groot images en video's was het niet echt duidelijk. Ik besteed wat tijd om het te vinden.
+In de groot images en video's was het niet echt duidelijk. Ik besteed wat tijd om het te vinden. Misschien kunnen ze een kleur geven aan de de vierkant.
 
 ![Screenshot 2024-04-19 004911](https://github.com/Abeeryu/break-the-web/assets/144008500/e7de494a-7966-4003-9f04-6a081dc00e93)
 ![Screenshot 2024-04-19 004955](https://github.com/Abeeryu/break-the-web/assets/144008500/bdbf4c76-787f-4c89-8f4a-53c9cdae906c)
